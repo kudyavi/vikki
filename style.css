@@ -1,0 +1,386 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #000;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: #fff;
+}
+
+.logo {
+  width: 65px;
+  height: 64px;
+  background: url(logo.svg);
+}
+
+nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 400;
+}
+
+.btn-header {
+  padding: 10px 25px;
+  background-color: #7CE0FF;
+  border-radius: 25px;
+  color: #000;
+  font-weight: 400;
+  text-decoration: none;
+  margin-left: 30px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; 
+  width: 100%;
+  height: 800px;
+  padding: 0 80px;
+  background-image: url('img1.png'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+.hero-text {
+  max-width: 600px;
+  text-align: left;
+}
+
+.hero-text h1 {
+  font-weight: 800;
+  font-size: 60px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.2;
+  margin-bottom: 30px;
+  color: black;
+}
+
+.hero-text .btn-hero {
+  padding: 15px 30px;
+  background-color: rgba(255,255,255,0.8);
+  border-radius: 25px;
+  color: #000;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+
+
+
+/*СТОРІНКА КОНТАКТИ*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.cnt-section {
+  background: #e8e4c4;
+  padding: 80px 0 100px;
+}
+
+.cnt-container {
+  width: 85%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.cnt-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 60px;
+}
+
+.cnt-title {
+  font-size: 48px;
+  font-weight: 500;
+  color: #111;
+}
+
+.cnt-info {
+  max-width: 420px;
+}
+
+.cnt-item {
+  margin-bottom: 25px;
+}
+
+.cnt-icon {
+  width: 22px;
+  height: 22px;
+  
+}
+
+.cnt-icons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.cnt-text {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 5px;
+}
+
+.cnt-phone {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.cnt-subscribe {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  background: #f3f3f3;
+  border-radius: 20px;
+  padding: 50px 60px;
+}
+
+.cnt-left img {
+  width: 340px;
+}
+
+.cnt-right {
+  max-width: 480px;
+}
+
+.cnt-subtitle {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.cnt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cnt-input {
+  padding: 16px 20px;
+  border-radius: 30px;
+  border: none;
+  background: #e8e4c4;
+  font-size: 14px;
+  color: #000;
+}
+
+.cnt-btn {
+  padding: 16px;
+  border-radius: 30px;
+  border: none;
+  background: #6ec1cf;
+  color: black;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cnt-btn:hover {
+  background: #5ab0be;
+}
+
+
+
+/*СТОРІНКА ПІДТРИМАТИ ФОНД*/
+.donation-page * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.donation-page {
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* контейнер */
+.donation-container {
+  text-align: center;
+  width: 100%;
+}
+
+.donation-title {
+  font-size: 36px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.donation-subtitle {
+  font-size: 14px;
+  color: #9e9e9e;
+  margin-bottom: 30px;
+}
+
+.donation-goal {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.donation-counter {
+  font-size: 42px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  margin-bottom: 30px;
+}
+
+.donation-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #4fc3dc;
+  color: #000;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.donation-btn:hover {
+  background: #3ab0c8;
+}
+
+
+/*СТОРІНКА ГОЛОВНА*/
+.golovna-body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: white;
+}
+
+.golovna-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.golovna-container {
+    text-align: center;
+    max-width: 900px;
+    padding: 20px;
+}
+
+.golovna-title {
+    font-size: 42px;
+    font-weight: 600;
+    color: #222;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.golovna-subtitle {
+    font-size: 20px;
+    font-weight: 400;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.golovna-text {
+    font-size: 16px;
+    font-weight: 300;
+    color: #888;
+}
+
+/*СТОРІНКА ЧИМ ЗАЙМАЄТЬСЯ ФОНД*/
+.about-body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #f4f6f7;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.about-block {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #dfeff3;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 30px;
+    gap: 40px;
+}
+
+.about-text {
+    width: 50%;
+}
+
+.about-title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.about-description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #000;
+}
+
+.about-image {
+    width: 50%;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+    display: block;
+}
+
+.about-button-wrap {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.about-button {
+    background: #58c3d4;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    color: #000;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.about-button:hover {
+    background: #3aaec0;
+}
+
